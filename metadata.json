@@ -1,0 +1,8 @@
+{
+  "name": "Beau - AI Road Companion",
+  "description": "A hands-free AI companion for long-haul drivers, providing safety monitoring, retail intelligence gathering, and regional insights with a Southern flair.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
